@@ -2,7 +2,7 @@
    Every page reads these. Replace the CAPITALS placeholders before going live. */
 const CONFIG = {
   // Windows installer, kept in this website's downloads/ folder. Always replace it with exactly this file name.
-  download: "downloads/Timeless-Setup.exe",
+  download: "https://github.com/timeless-app/timeless-app.github.io/releases/download/v2.3.1/Timeless-Setup.exe",
   version: "2.3.1",
 
   // Freemius checkout links (Freemius dashboard → Plans → "Get Checkout").
