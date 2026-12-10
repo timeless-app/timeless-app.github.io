@@ -30,12 +30,12 @@
     a.href = url; a.target = "_blank"; a.rel = "noopener";
   });
 
-  // Black Friday bar
+  // Christmas bar
   const bar = document.getElementById("deal");
   if (bar && (live || teaser)) {
     const nice = (d) => new Date(d + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
     const deals = (D.percent ? D.percent + "% off · " : "") + "Individual " + D.prices.individual + " · Team " + D.prices.team;
-    document.getElementById("deal-text").textContent = live ? "Black Friday: " + deals + " with code" : "Black Friday deal from " + nice(D.from) + ": " + deals + " with code";
+    document.getElementById("deal-text").textContent = live ? "Christmas: " + deals + " with code" : "Christmas deal from " + nice(D.from) + ": " + deals + " with code";
     document.getElementById("deal-when").textContent = live ? "· until " + nice(D.to) : "";
     const btn = document.getElementById("deal-code"); btn.textContent = D.code;
     btn.addEventListener("click", () => {
